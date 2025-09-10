@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gokul — Digital Portfolio</title>
+  <meta name="description" content="Digital portfolio — projects, skills and contact.">  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#60a5fa;--glass: rgba(255,255,255,0.04);font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+    *{box-sizing:border-box} html,body{height:100%; margin:0; background:linear-gradient(180deg,var(--bg),#071021 120%); color:#e6eef8} a{color:var(--accent); text-decoration:none}
+    header{backdrop-filter:blur(6px); background:linear-gradient(90deg, rgba(255,255,255,0.02), transparent); position:sticky; top:0; z-index:40}
+    .container{max-width:1100px; margin:0 auto; padding:28px}
+    nav{display:flex; align-items:center; justify-content:space-between}
+    .brand{display:flex; align-items:center; gap:12px} .brand .logo{width:44px; height:44px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; font-weight:700; background:#fff} .brand .logo img{width:100%; height:100%; object-fit:cover}
+    .navlinks{display:flex; gap:18px; align-items:center} .btn{padding:10px 14px; border-radius:10px; background:var(--accent); color:#04263b; font-weight:600}
+    .hero{display:grid; grid-template-columns:1fr 420px; gap:36px; align-items:center; padding:60px 0} .hero h1{font-size:36px; margin:0 0 12px} .hero p.lead{color:var(--muted); margin:0 0 18px} .hero .cta{display:flex; gap:12px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent); border:1px solid rgba(255,255,255,0.04); padding:20px; border-radius:14px}
+    .about{display:flex; gap:20px; align-items:center} .avatar{width:120px; height:120px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; font-size:28px; background:#fff} .avatar img{width:100%; height:100%; object-fit:cover}
+    .skills{display:flex; gap:10px; flex-wrap:wrap} .skill{background:var(--glass); padding:8px 10px; border-radius:10px; color:var(--muted); font-weight:600}
+    .projects{display:grid; grid-template-columns:1fr; gap:18px} .project{display:flex; flex-direction:column; gap:12px} .project img{width:100%; border-radius:10px; object-fit:cover; height:160px} .project .meta{display:flex; justify-content:space-between; align-items:center}
+    form{display:grid; gap:10px} input,textarea{background:transparent; border:1px solid rgba(255,255,255,0.06); padding:12px; border-radius:8px; color:inherit} textarea{min-height:120px}
+    footer{padding:28px 0; color:var(--muted); font-size:14px}
+    @media (max-width:980px){ .hero{grid-template-columns:1fr;} .projects{grid-template-columns:1fr} .navlinks{display:none}}
+  </style></head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo"><img src="your-photo.jpg" alt="Gokul C"></div>
+          <div>
+            <div style="font-weight:700">Gokul C</div>
+            <div style="font-size:12px;color:var(--muted)">Web Developer — UI / Frontend</div>
+          </div>
+        </div>
+        <div class="navlinks">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <section class="hero" id="home">
+      <div>
+        <h1>Hi — I’m Gokul. I build clean, accessible websites.</h1>
+        <p class="lead">I design and develop responsive web apps and websites. I enjoy turning complex problems into simple, beautiful interfaces.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">See Project</a>
+          <a style="padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06)" href="#about">Download Resume</a>
+        </div>
+      </div><aside class="card">
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <div style="display:flex; justify-content:space-between; align-items:center">
+        <div style="font-weight:700">Contact</div>
+        <div style="font-size:13px;color:var(--muted)">Available for freelance</div>
+      </div>
+      <div style="display:flex; gap:10px; align-items:center">
+        <div class="avatar"><img src="your-photo.jpg" alt="Gokul C"></div>
+        <div>
+          <div style="font-weight:700">Gokul C</div>
+          <div style="font-size:13px;color:var(--muted)">Frontend developer — HTML, CSS, JS</div>
+        </div>
+      </div>
+      <div style="display:flex; gap:10px; margin-top:6px; flex-wrap:wrap">
+        <a href="#" aria-label="github" style="font-size:18px"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="linkedin" style="font-size:18px"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="twitter" style="font-size:18px"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<section style="margin-top:30px" id="about">
+  <div class="card">
+    <h3 style="margin-top:0">About Me</h3>
+    <p style="color:var(--muted)">I’m a web developer focused on building performant, accessible experiences on the web. I work with HTML, CSS, JavaScript and modern frontend tools. I care about semantics, responsive design and user experience.</p>
+    <h4 style="margin-bottom:8px">Skills</h4>
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Responsive Design</span>
+      <span class="skill">Git</span>
+      <span class="skill">React (basics)</span>
+    </div>
+  </div>
+</section>
+
+<section style="margin-top:28px">
+  <h3>Project</h3>
+  <div class="projects" id="projects">
+    <article class="project card">
+      <img src="https://via.placeholder.com/800x450.png?text=Project+1" alt="Project screenshot">
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <h4 style="margin:0">Project One</h4>
+          <span style="font-size:13px;color:var(--muted)">2025</span>
+        </div>
+        <p style="color:var(--muted); margin:8px 0 0">A responsive landing page built with semantic HTML and CSS. Focused on accessibility and performance.</p>
+        <div style="margin-top:10px; display:flex; gap:8px">
+          <a href="#">Live</a>
+          <a href="#">Source</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section style="margin-top:28px" id="contact">
+  <h3>Contact</h3>
+  <div class="card" style="display:grid; grid-template-columns:1fr 360px; gap:18px;">
+    <form onsubmit="event.preventDefault(); alert('Message sent (demo)')">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Subject">
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit" class="btn">Send message</button>
+    </form>
+
+    <aside style="color:var(--muted);">
+      <h4 style="margin-top:0">Other ways to reach me</h4>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/yourname</a></p>
+      <p>GitHub: <a href="#">github.com/yourname</a></p>
+    </aside>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center">
+      <div>&copy; <span id="year"></span> Gokul C</div>
+      <div style="color:var(--muted)">Built with ❤️ — HTML & CSS</div>
+    </div>
+  </footer>  <script>document.getElementById('year').textContent = new Date().getFullYear();</script></body>
+</html>
